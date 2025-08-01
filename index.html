@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Jogo de Adivinhação</title>
+</head>
+
+<body>
+    <main class="container">
+        <h1 class="titulo_do_jogo">Jogo de Adivinhação</h1>
+        <p class="descricao_do_jogo">Digite um número entre 1 e 100:</p>
+        <input type="number" id="inputChute" />
+        <div class="botoes">
+            <button onclick="verificarChute()" class="botao_chutar">Chutar</button>
+            <button onclick="reiniciarJogo()" id="btnReiniciar" class="botao_reniciar" style="display: none;">Novo Jogo</button>
+        </div>
+        <p class="mensagem" id="mensagem"></p>
+        <p class="tentativas" id="tentativas"></p>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
